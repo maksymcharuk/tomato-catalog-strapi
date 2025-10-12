@@ -492,6 +492,12 @@ export interface ApiTomatoTomato extends Struct.CollectionTypeSchema {
           localized: true;
         };
       }>;
+    externalId: Schema.Attribute.UID &
+      Schema.Attribute.SetPluginOptions<{
+        i18n: {
+          localized: true;
+        };
+      }>;
     images: Schema.Attribute.Media<'images' | 'files', true> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
